@@ -1,3 +1,4 @@
+// NOTE: Synthesizer Web Audio API fallback slots
 export const SOUND_SLOTS = [
   {
     key: 'correct',
