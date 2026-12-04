@@ -1,6 +1,6 @@
 # FAMILY 100
 
-Aplikasi web game kuis interaktif **FAMILY 100** yang dibangun dengan **React (Vite)**, **Tailwind CSS**, **Framer Motion** (animasi kartu flip 3D & transisi), dan **Canvas Confetti**. Aplikasi berjalan 100% secara lokal menggunakan `localStorage` (bank soal, pengaturan, progres game) dan `IndexedDB` (penyimpanan file audio custom `.mp3`/`.wav`).
+Aplikasi web game kuis interaktif bergenre **FAMILY 100** yang dibangun dengan **React (Vite)**, **Tailwind CSS**, **Framer Motion** (animasi kartu flip 3D & transisi), dan **Canvas Confetti**. Aplikasi berjalan 100% secara lokal menggunakan `localStorage` (bank soal, pengaturan, progres game) dan `IndexedDB` (penyimpanan file audio custom `.mp3`/`.wav`).
 
 ---
 
