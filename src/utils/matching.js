@@ -1,4 +1,7 @@
 // Strict phrase normalization: lowercase and strip all spaces & special characters
+/**
+ * Normalize input string strictly for comparison
+ */
 export function normalizeStrict(str) {
   return (str || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 }
