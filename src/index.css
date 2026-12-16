@@ -52,6 +52,7 @@
 }
 
 /* Studio board subtle inner bevel */
+
 .board-frame {
   box-shadow:
     0 20px 50px -12px rgba(0, 0, 0, 0.65),
