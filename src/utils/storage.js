@@ -1,7 +1,6 @@
 import { DEFAULT_QUESTIONS, DEFAULT_SETTINGS } from '../data/defaultQuestions';
 
 const KEYS = {
-  // Storage keys updated for v3 schema
   QUESTIONS: 'f100_questions_v3',
   SETTINGS: 'f100_settings_v3',
   GAME_STATE: 'f100_gamestate_v3',
