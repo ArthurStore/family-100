@@ -1,5 +1,6 @@
 import { DEFAULT_QUESTIONS, DEFAULT_SETTINGS } from '../data/defaultQuestions';
 
+/** Storage keys mapping version 3 */
 const KEYS = {
   QUESTIONS: 'f100_questions_v3',
   SETTINGS: 'f100_settings_v3',
