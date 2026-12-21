@@ -29,7 +29,7 @@ export function levenshtein(a, b) {
 }
 
 /**
- * Strict Phrase Matching (Optimized):
+ * Strict Phrase Matching:
  * - Forbids 1-word partial matching.
  * - Compares normalized whole phrase against answer.text or any item in answer.aliases.
  * - Light typo tolerance (Levenshtein distance <= 1 for short/medium, <= 2 for >= 12 chars)
