@@ -1,7 +1,7 @@
 export const SOUND_SLOTS = [
   {
     key: 'correct',
-    label: 'Jawaban Benar ("Ding!")',
+    label: 'Jawaban Benar ("Ding! Sound")',
     description: 'Diputar saat jawaban benar & kartu survei terbuka.',
   },
   {
